@@ -28,3 +28,6 @@ REPORT="config_comparison_report.txt"
     echo "COMPLETE DIFFERENCE:"
     diff -u "$FILE1" "$FILE2" || true
 
+} > "$REPORT"
+
+echo "Report generated: $REPORT"
