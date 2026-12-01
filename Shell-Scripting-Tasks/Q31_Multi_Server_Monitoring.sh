@@ -26,3 +26,23 @@ do
     then
         IFS=, read -r CPU MEM DISK UPTIME <<< "$RESULT"
 
+        STATUS="HEALTHY"
+
+        if awk -v c="$CPU" -v m="$MEM" -v d="$DISK" \
+            'BEGIN {exit !(c>90 || m>90 || d>90)}'
+        then
+            STATUS="CRITICAL"
+        elif awk -v c="$CPU" -v m="$MEM" -v d="$DISK" \
+            'BEGIN {exit !(c>80 || m>80 || d>80)}'
+        then
+            STATUS="WARNING"
+        fi
+
+        echo "$SERVER,$CPU,$MEM,$DISK,\"$UPTIME\",$STATUS" >> "$REPORT"
+    else
+        echo "$SERVER,,,,,UNREACHABLE" >> "$REPORT"
+    fi
+
+done < servers.txt
+
+echo "Consolidated health report generated"
