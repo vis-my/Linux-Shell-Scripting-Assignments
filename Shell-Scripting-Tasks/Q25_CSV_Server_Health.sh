@@ -20,3 +20,7 @@ do
         echo "$hostname,$cpu,$memory,$disk" >> "$REPORT"
     fi
 
+done < "$INPUT"
+
+echo "Unhealthy server report generated"
+cat "$REPORT"
