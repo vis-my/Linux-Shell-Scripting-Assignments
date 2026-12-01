@@ -1,0 +1,5 @@
+hostname,cpu,memory,disk
+server1,45,60,70
+server2,90,85,95
+server3,50,55,60
+server4,88,92,75
