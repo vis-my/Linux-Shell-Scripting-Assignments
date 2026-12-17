@@ -1,0 +1,16 @@
+#!bin/bash
+
+echo "enter 1st no"
+read num1
+
+echo "enter 2nd no"
+read num2
+
+sum=$((num1%num2))
+
+if [ $sum -ge 0 ]
+then
+echo "result=$sum"
+else 
+echo "result is -ve"
+fi

@@ -1,0 +1,13 @@
+#/bin/bash
+if [ "$1" -eq "$2" ]
+then
+echo "same numbers are not aloowed"
+exit
+fi
+
+if [ "$1" -gt "$2" ]
+then
+echo "$1 is gretter than $2"
+else 
+echo "$2 is gretter than $1"
+fi

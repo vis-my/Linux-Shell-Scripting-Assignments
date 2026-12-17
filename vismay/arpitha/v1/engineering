@@ -1,0 +1,21 @@
+DevOps is a set of cultural philosophies, practices, and tools that combines software development (Dev) and IT operations (Ops) into a single, continuous workflow.
+
+Core Principles
+
+• Shared Ownership: Development and operations teams work together across the entire application lifecycle rather than working in isolated silos.
+• Automation: Manual, repetitive tasks—like building, testing, and deploying code—are automated to increase speed and reduce human error.
+• Rapid Feedback Loops: Real-time monitoring and logging catch issues early and feed data back into the next development cycle.
+
+Key Practices & Concepts
+
+• CI/CD (Continuous Integration & Continuous Delivery): Automatically builds, tests, and pushes code changes to production safely and frequently.
+• Infrastructure as Code (IaC): Manages and provisions servers and networks through configuration files rather than manual setup.
+• DevSecOps: Integrates security checks into every phase of the development pipeline rather than treating security as an afterthought.
+• Monitoring & Observability: Tracks system performance, logs, and error rates in real time.
+
+Common DevOps Tools
+
+• Version Control: Git, GitHub, GitLab, Bitbucket
+• CI/CD Automation: GitHub Actions, GitLab CI, Jenkins
+• Containerization & Orchestration: Docker, Kubernetes
+• Infrastructure as Code: Terraform, Ansible
